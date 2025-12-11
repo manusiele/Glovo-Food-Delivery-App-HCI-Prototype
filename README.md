@@ -38,17 +38,17 @@ A comprehensive food delivery platform prototype built with React, featuring thr
 
 ### 1. Install Dependencies
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 ### 2. Configure Environment Variables
 
 Create a `.env` file in the root directory:
 
-\`\`\`bash
+```bash
 VITE_GEMINI_API_KEY=your_gemini_api_key_here
-\`\`\`
+```
 
 To get a Gemini API key:
 1. Visit [Google AI Studio](https://makersuite.google.com/app/apikey)
@@ -57,23 +57,23 @@ To get a Gemini API key:
 
 ### 3. Run Development Server
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 The app will be available at `http://localhost:5173`
 
 ### 4. Build for Production
 
-\`\`\`bash
+```bash
 npm run build
-\`\`\`
+```
 
 ### 5. Preview Production Build
 
-\`\`\`bash
+```bash
 npm run preview
-\`\`\`
+```
 
 ## Usage
 
@@ -105,19 +105,21 @@ The app has three login options:
 
 ## Project Structure
 
-\`\`\`
-HCI/
+```
+glovo-hci-prototype/
 ├── src/
-│   ├── App.jsx          # Main application component
+│   ├── App.jsx          # All UI + logic for customer/vendor/driver flows
 │   ├── main.jsx         # React entry point
-│   └── index.css        # Global styles with Tailwind
-├── public/              # Static assets
-├── index.html           # HTML template
-├── package.json         # Dependencies and scripts
+│   └── index.css        # Tailwind directives + global styles
+├── public/              # Static assets served by Vite
+├── index.html           # Root HTML shell
+├── package.json         # Scripts and dependencies
+├── package-lock.json    # Locked dependency tree
 ├── vite.config.js       # Vite configuration
 ├── tailwind.config.js   # Tailwind CSS configuration
-└── .env                 # Environment variables (create this)
-\`\`\`
+├── postcss.config.js    # PostCSS setup for Tailwind
+└── .env                 # Local environment variables (create this)
+```
 
 ## Troubleshooting
 
@@ -142,3 +144,4 @@ HCI/
 ## License
 
 This is a prototype for educational purposes (HCI Assignment).
+
